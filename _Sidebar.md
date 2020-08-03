@@ -1,4 +1,4 @@
-1. Encrypter File
+1. [Encrypter File]((https://github.com/SamoraMachel/Password-Wallet/wiki/Encrpter-File))
      1. Encrypt
 2. Decrypter File
    1. Decrypt
