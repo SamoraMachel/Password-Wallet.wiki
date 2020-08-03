@@ -1,6 +1,6 @@
 ## Password-Wallet Code Documentation
 ### Table of contents
-* [Encrypter File](Password-Wallet/wiki/Encrpter-File)
+* [Encrypter File](https://github.com/SamoraMachel/Password-Wallet/wiki/Encrpter-File)
    * Encrypt
 * Decrypter File
   * Decrypt
